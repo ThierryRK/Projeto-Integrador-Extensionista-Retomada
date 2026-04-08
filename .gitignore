@@ -1,0 +1,16 @@
+venv/
+.venv/
+env/
+bin/
+lib/
+share/
+*.db
+*.sqlite3
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+.env
+Thumbs.db
+desktop.ini
